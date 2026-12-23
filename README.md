@@ -1,2 +1,64 @@
-# drainage-services
-مأرب المدينة | دليل خدمات الصرف الصحي وتسليك المجاري وشفط البيارات وتنظيف البالوعات في الشارقة ودبي ورأس الخيمة. MARIB AL MADINA – UAE drainage services.
+![شعار مأرب المدينة M–M–A](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/marib-al-madina-logo-header.png?w=150)
+
+# مأرب المدينة | خدمات الصرف الصحي في الشارقة ودبي ورأس الخيمة
+
+**MARIB AL MADINA — Drainage & Sanitation Services, UAE**
+
+دليل رسمي لاختيار الخدمة المناسبة لانسداد المجاري أو بطء التصريف أو شفط البيارات أو روائح الصرف في المنازل والفلل والمطاعم والمنشآت. ينتقل الفريق إلى موقع العميل بعد تأكيد الموعد ونطاق الخدمة والتوفر.
+
+- **اتصال:** 052 648 0547 · [واتساب](https://wa.me/971526480547)
+- [طلب معاينة الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [خطوات تجهيز الطلب](https://maribsanitation.wordpress.com/service-request-guide/)
+
+![صورة توضيحية لسيارة شفط مياه الصرف قرب فيلا](https://maribsanitation.wordpress.com/wp-content/uploads/2026/12/marib-villa-septic-tank-pumping-home.webp)
+
+## الخدمات الرئيسية والفرعية حسب الإمارة
+
+| الخدمة | الشارقة | دبي | رأس الخيمة |
+|---|---|---|---|
+| تسليك المجاري | [الشارقة](https://maribsanitation.wordpress.com/خدمة-تسليك-المجاري-في-الشارقة/) | [دبي](https://maribsanitation.wordpress.com/drain-unblocking-dubai/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-unblocking/) |
+| تنظيف البالوعات والمصارف | [الشارقة](https://maribsanitation.wordpress.com/sharjah-drain-cleaning/) | [دبي](https://maribsanitation.wordpress.com/dubai-drain-cleaning/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-cleaning/) |
+| شفط البيارات ومياه الصرف | [الشارقة](https://maribsanitation.wordpress.com/sewage-suction-sharjah-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-sewage-suction-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-sewage-pumping/) |
+| معالجة روائح المجاري | [الشارقة](https://maribsanitation.wordpress.com/sharjah-sewer-odor-treatment-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-sewer-odor-treatment-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-sewer-odor/) |
+| فحص خطوط الصرف بالكاميرا | [الشارقة](https://maribsanitation.wordpress.com/sharjah-drain-camera-inspection-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-drain-camera-inspection-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-camera-inspection/) |
+| تنظيف بالضغط المائي العالي | [الشارقة](https://maribsanitation.wordpress.com/sharjah-hydro-jet-cleaning-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-hydro-jet-cleaning-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-hydro-jetting/) |
+| تنظيف المناهيل وغرف التفتيش | [الشارقة](https://maribsanitation.wordpress.com/sharjah-manhole-inspection-chamber-cleaning/) | [دبي](https://maribsanitation.wordpress.com/dubai-manhole-cleaning-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-manhole-cleaning/) |
+| معاينة طفح المجاري ورجوع المياه | [الشارقة](https://maribsanitation.wordpress.com/sharjah-sewer-overflow-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-sewer-overflow-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-sewer-overflow/) |
+| الصيانة الوقائية للصرف | [الشارقة](https://maribsanitation.wordpress.com/sharjah-drain-maintenance-service/) | [دبي](https://maribsanitation.wordpress.com/dubai-drain-maintenance-service/) | [رأس الخيمة](https://maribsanitation.wordpress.com/ras-al-khaimah-preventive-drainage-maintenance/) |
+
+## دليل مناطق الخدمة والمستودعات
+
+- **الشارقة**: [الصفحة الرئيسية للصرف الصحي](https://maribsanitation.wordpress.com/sharjah-drainage-services/) · [دليل الأحياء والمناطق](https://maribsanitation.wordpress.com/sharjah-service-areas/) · [مستودع الإمارة](https://github.com/marabelmadennhsanitation/sharjah-services)
+- **دبي**: [الصفحة الرئيسية للصرف الصحي](https://maribsanitation.wordpress.com/dubai-drainage-services/) · [دليل الأحياء والمناطق](https://maribsanitation.wordpress.com/dubai-service-areas/) · [مستودع الإمارة](https://github.com/marabelmadennhsanitation/dubai-services)
+- **رأس الخيمة**: [الصفحة الرئيسية للصرف الصحي](https://maribsanitation.wordpress.com/ras-al-khaimah-drainage-services/) · [دليل الأحياء والمناطق](https://maribsanitation.wordpress.com/ras-al-khaimah-service-areas/) · [مستودع الإمارة](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services)
+
+## كيف تختار الخدمة الصحيحة؟
+
+- انسداد مصرف واحد أو بطء البالوعة: ابدأ بتحديد المصرف المتأثر ومدى تكرار المشكلة.
+- تكرار الانسداد بعد التسليك: قد يلزم فحص خط الصرف بالكاميرا أو تقييم تنظيفه بالضغط، حسب نوع الخط وحالته.
+- ارتفاع مستوى البيارة: استفسر عن الشفط وفق نوع العقار وإمكانية الوصول.
+- روائح المجاري: فرّق بين جفاف مصرف قليل الاستخدام، مشكلة تهوية، رواسب أو خلل في الخط.
+- رجوع المياه في عدة وحدات: أوقف استخدام المصارف المتأثرة ونسق مع إدارة المبنى. طفح الشبكة العامة يُبلّغ للجهة المحلية المختصة.
+
+## مقالات وأدلة الصرف الصحي
+
+- [الفرق بين التسليك والشفط وتنظيف خطوط الصرف](https://maribsanitation.wordpress.com/2026/11/03/drainage-symptom-service-decision-guide/)
+- [أسباب رجوع مياه الصرف من البالوعات](https://maribsanitation.wordpress.com/2026/10/30/what-to-do-during-sewage-backflow/)
+- [متى يفيد فحص المجاري بالكاميرا؟](https://maribsanitation.wordpress.com/2026/10/30/when-cctv-drain-inspection-needed/)
+- [رجوع مياه الغسالة من بالوعة الحمام](https://maribsanitation.wordpress.com/2026/10/30/washing-machine-water-backs-up-bathroom-drain/)
+- [عوامل تكلفة شفط البيارات في الشارقة](https://maribsanitation.wordpress.com/2026/10/31/sewage-tanker-suction-cost-factors-sharjah/)
+- [التسليك أم تنظيف مصيدة الدهون؟](https://maribsanitation.wordpress.com/2026/10/30/grease-trap-vs-drain-cleaning/)
+- [مقارنة عروض شفط البيارات برأس الخيمة](https://maribsanitation.wordpress.com/2026/12/13/rak-tanker-quote-comparison/)
+- [دليل بلاغ الشبكة العامة مقابل صرف العقار](https://maribsanitation.wordpress.com/2026/11/02/private-property-drain-vs-public-sewer-backflow-reporting-uae-guide/)
+- [مركز المعرفة والمقالات](https://maribsanitation.wordpress.com/drainage-knowledge-center/)
+
+## قبل طلب المعاينة
+
+اذكر الإمارة والمنطقة ونوع العقار، المصرف المتأثر، مدة المشكلة وهل تتكرر أو تظهر في أكثر من نقطة. اطلب تأكيد نطاق الفحص والتكلفة قبل التنفيذ. لا تضع بياناتك الخاصة أو صور العقار في GitHub Issues؛ تواصل معنا مباشرة.
+
+## English
+
+Drain unblocking, drain and gully cleaning, septic tank and sewage pumping enquiries, sewer odour assessment, CCTV drain inspection, hydro-jetting, inspection chamber cleaning, backflow assessment and preventive maintenance in Sharjah, Dubai and Ras Al Khaimah. [English drainage guide](https://maribsanitation.wordpress.com/en/drainage-services/).
+
+## تابع مأرب المدينة
+
+[الموقع الرسمي](https://maribsanitation.wordpress.com/) · [جرافتار](https://maribalmadinah.link/) · [Instagram](https://www.instagram.com/maraibalmadina/) · [Facebook](https://www.facebook.com/maraibalmadina) · [Threads](https://www.threads.com/@maraibalmadina) · [YouTube](https://www.youtube.com/@marabalmadenh) · [TikTok](https://www.tiktok.com/@marab_elmadennh_ph) · [X](https://x.com/maribsanitation) · [Pinterest](https://www.pinterest.com/marabelmadennhp/) · [LinkedIn](https://www.linkedin.com/in/marab-elmadennh-5866ba358)
