@@ -68,3 +68,23 @@ Drain unblocking, drain and gully cleaning, septic tank and sewage pumping enqui
 ## تابع مأرب المدينة
 
 [الموقع الرسمي](https://maribsanitation.wordpress.com/) · [جرافتار](https://maribalmadinah.link/) · [Instagram](https://www.instagram.com/maraibalmadina/) · [Facebook](https://www.facebook.com/maraibalmadina) · [Threads](https://www.threads.com/@maraibalmadina) · [YouTube](https://www.youtube.com/@marabalmadenh) · [TikTok](https://www.tiktok.com/@marab_elmadennh_ph) · [X](https://x.com/maribsanitation) · [Pinterest](https://www.pinterest.com/marabelmadennhp/) · [LinkedIn](https://www.linkedin.com/in/marab-elmadennh-5866ba358)
+
+
+## سجل متابعة الصرف لمديري المرافق | Drainage maintenance checklist
+
+يصلح هذا السجل للمباني السكنية والفيلات والمطاعم والمنشآت في الإمارات الثلاث. احتفظ به لدى إدارة العقار؛ ولا تضع تفاصيل العملاء أو العناوين في مستودع عام.
+
+| البند | ما يُسجّل قبل المعاينة |
+|---|---|
+| نطاق المشكلة | مصرف واحد، عدة مصارف، طابق واحد أم عدة وحدات؟ |
+| نمط التكرار | تاريخ البداية، وقت ظهور الرجوع أو الرائحة، ومتى تم آخر تسليك أو تنظيف. |
+| نوع الاستخدام | مطبخ، حمام، ساحة، مغسلة أو منشأة غذائية؛ وهل توجد مصيدة دهون؟ |
+| السلامة | عند رجوع مياه الصرف أوقف استخدام المصارف المتأثرة واعزل المنطقة؛ لا تفتح المناهيل ولا تخلط المواد الكيميائية. |
+| حدود العمل | تأكد من مسؤولية إدارة العقار أو الجهة المختصة بالشبكة العامة، وإمكانية الوصول الآمن. |
+| نتيجة المعاينة | اتفق على نطاق العمل، سبب المشكلة المحتمل، الخطوة التالية والتكلفة، ثم سجّل النتيجة وتاريخ المراجعة. |
+
+**أدلة اختيار الخدمة حسب المشكلة والحي:** [الشارقة](https://github.com/marabelmadennhsanitation/sharjah-services#%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9--find-the-right-guide) · [دبي](https://github.com/marabelmadennhsanitation/dubai-services#%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A--find-the-right-guide) · [رأس الخيمة](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services#%D8%A7%D8%A8%D8%AF%D8%A3-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%88%D8%A7%D8%AC%D9%87%D9%83--find-the-right-guide).
+
+**English:** Record the affected fixtures, recurrence, property type, recent maintenance, safe access and agreed scope before arranging an inspection. If several units are affected, coordinate with building management; public sewer incidents should be reported to the responsible authority. [Request an inspection](https://maribsanitation.wordpress.com/en/contact/) or read the [English drainage guide](https://maribsanitation.wordpress.com/en/drainage-services/).
+
+[العودة إلى دليل مأرب المدينة](https://github.com/marabelmadennhsanitation) · [الحسابات الرسمية](https://maribalmadinah.link/).
